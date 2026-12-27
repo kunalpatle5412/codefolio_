@@ -1,0 +1,2 @@
+const {test}=require('node:test');const assert=require('node:assert/strict');const core=require('./core.cjs');
+test('links and template allowlist',()=>{assert.equal(core.publicLink(null),null);assert.equal(core.publicLink('https://example.invalid'),'https://example.invalid/');assert.throws(()=>core.publicLink('javascript:alert(1)'));assert.throws(()=>core.publicLink('https://user:pass@example.invalid'));assert.equal(core.themeFor('../../secret'),'minimal');});

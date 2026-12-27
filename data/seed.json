@@ -1,0 +1,94 @@
+{
+  "profiles": [
+    {
+      "id": "PF1",
+      "ownerId": "U1",
+      "username": "demo1",
+      "name": "Demo Developer 1",
+      "bio": "Fictional engineer building useful tools.",
+      "templateId": "minimal",
+      "published": true,
+      "skills": {
+        "frontend": [
+          "React"
+        ],
+        "backend": [
+          "Node.js"
+        ]
+      },
+      "projects": [
+        {
+          "title": "Demo planning tool",
+          "description": "Fictional portfolio sample",
+          "techStack": [
+            "JavaScript"
+          ],
+          "repoUrl": null,
+          "liveUrl": null,
+          "screenshotUrl": null
+        }
+      ],
+      "resumeUrl": null
+    },
+    {
+      "id": "PF2",
+      "ownerId": "U2",
+      "username": "demo2",
+      "name": "Demo Developer 2",
+      "bio": "Fictional engineer building useful tools.",
+      "templateId": "corporate",
+      "published": true,
+      "skills": {
+        "frontend": [
+          "React"
+        ],
+        "backend": [
+          "Node.js"
+        ]
+      },
+      "projects": [
+        {
+          "title": "Demo planning tool",
+          "description": "Fictional portfolio sample",
+          "techStack": [
+            "JavaScript"
+          ],
+          "repoUrl": null,
+          "liveUrl": null,
+          "screenshotUrl": null
+        }
+      ],
+      "resumeUrl": null
+    },
+    {
+      "id": "PF3",
+      "ownerId": "U3",
+      "username": "demo3",
+      "name": "Demo Developer 3",
+      "bio": "Fictional engineer building useful tools.",
+      "templateId": "minimal",
+      "published": true,
+      "skills": {
+        "frontend": [
+          "React"
+        ],
+        "backend": [
+          "Node.js"
+        ]
+      },
+      "projects": [
+        {
+          "title": "Demo planning tool",
+          "description": "Fictional portfolio sample",
+          "techStack": [
+            "JavaScript"
+          ],
+          "repoUrl": null,
+          "liveUrl": null,
+          "screenshotUrl": null
+        }
+      ],
+      "resumeUrl": null
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+coverage/
+dist/
+data/local-db.json
+data/local-db.json.tmp
+data/outbox.jsonl
+data/session-secret.txt
+data/lab-password.txt
